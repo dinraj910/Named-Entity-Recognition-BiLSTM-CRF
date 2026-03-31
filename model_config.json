@@ -1,0 +1,28 @@
+{
+  "vocab_size": 21011,
+  "num_tags": 9,
+  "embed_dim": 128,
+  "lstm_units": 128,
+  "max_len": 37,
+  "dropout": 0.33,
+  "tag_names": [
+    "O",
+    "B-PER",
+    "I-PER",
+    "B-ORG",
+    "I-ORG",
+    "B-LOC",
+    "I-LOC",
+    "B-MISC",
+    "I-MISC"
+  ],
+  "pad_idx": 0,
+  "unk_idx": 1,
+  "val_f1": 80.6,
+  "test_f1": 71.28,
+  "test_precision": 74.18,
+  "test_recall": 68.6,
+  "date": "2026-03-30T17:58:10.150829",
+  "framework": "TensorFlow 2.19.0 pure-TF CRF",
+  "author": "DINRAJ K DINESH"
+}
